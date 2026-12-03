@@ -6,134 +6,134 @@
   },
   "questions": [
     {
-      "question": "What are the four measurements reported on RSG's post-thaw semen quality check?",
+      "question": "What are the three core evaluation parameters that RSG uses to assess frozen-thawed semen?",
       "choices": [
-        "Live-cell count, percent live cells, forward progression, and percent abnormal morphology",
-        "Fresh semen motility, frozen semen motility, sperm concentration, and pH level",
-        "Total cell count, viability percentage, temperature resistance, and genetic markers",
-        "Breeding soundness score, collection date, ram age, and seasonal readiness"
+        "Progressive motility, morphology, and viability",
+        "Fresh motility, morphology, and cold shock resistance",
+        "Progressive motility, breed type, and thermotolerance",
+        "Viability, age of sample, and processing method"
       ],
       "answer": 0,
       "slide": 11,
-      "feedback_correct": "Exactly right—these four measurements are the core of what the laboratory reports and what breeders use to evaluate frozen straws.",
-      "feedback_incorrect": "The post-thaw report focuses on what happens to sperm after freezing and thawing. Review Slide 11 to see the four specific measurements and what each one describes."
+      "feedback_correct": "Exactly right—progressive motility, morphology, and viability are the three parameters RSG evaluates together on every sample.",
+      "feedback_incorrect": "These parameters need to be evaluated together, not individually. Progressive motility (forward movement), morphology (cell structure), and viability (live-to-dead ratio) are what RSG actually measures."
     },
     {
-      "question": "According to RSG's published client criteria, what is the minimum live-cell count a sample must meet to pass?",
+      "question": "RSG's primary focus as a laboratory is on evaluating what specific sample type?",
       "choices": [
-        "20 million live cells",
-        "30 million live cells",
-        "50 million live cells",
-        "60 million live cells"
+        "Fresh semen from all livestock species",
+        "Frozen semen from rams and bucks only",
+        "Both fresh and frozen semen from equine and small ruminants",
+        "Breeding soundness exams and frozen semen quality checks"
       ],
       "answer": 1,
-      "slide": 17,
-      "feedback_correct": "That's the correct pass threshold—30 million or more live cells is what RSG's client guide requires.",
-      "feedback_incorrect": "Check the RSG client pass/fail table on Slide 17. The live-cell count pass value is at least 30 million."
+      "slide": 4,
+      "feedback_correct": "That's correct—RSG's narrow focus on frozen small ruminant semen is by design and allows them to build criteria specific to post-thaw biology.",
+      "feedback_incorrect": "RSG has a very specific niche: they evaluate only frozen semen from rams and bucks, not fresh semen or other species. This focused scope is their clinical strength."
     },
     {
-      "question": "A ram has a satisfactory breeding soundness exam report. What additional record do you need before you can advise the breeder about a frozen straw from that ram?",
+      "question": "At what point in the five-stage RSG workflow does the laboratory's evaluation actually begin?",
       "choices": [
-        "The ram's age and breed certificate",
-        "The post-thaw quality report for the specific collection the breeder plans to use",
-        "The veterinarian's notes on the ram's body condition score",
-        "The dates of all previous collections from that ram"
-      ],
-      "answer": 1,
-      "slide": 26,
-      "feedback_correct": "Correct—a satisfactory exam and a passing post-thaw report are two separate assessments, and you need the post-thaw result for the actual straws being used.",
-      "feedback_incorrect": "A satisfactory exam tells you about the ram's health and fresh semen on that date, but it does not predict how a frozen-thawed sample from a particular collection will perform. You need the post-thaw quality check for the straws in question."
-    },
-    {
-      "question": "A practice report shows 32 million live cells, 55% live, forward progression of 2.8 cell lengths per second, and 14% abnormal morphology. How does this sample classify against RSG's published criteria?",
-      "choices": [
-        "Clear pass on all four criteria",
-        "Fail because the percent live cells are too low",
-        "Fail because forward progression is below the minimum",
-        "Fail because abnormal morphology is at the boundary"
-      ],
-      "answer": 0,
-      "slide": 18,
-      "feedback_correct": "Well done—all four values meet or exceed the pass thresholds: 32 ≥ 30 million, 55% ≥ 50%, 2.8 ≥ 2, and 14% is below the 15% fail boundary.",
-      "feedback_incorrect": "Compare each value to the published pass row on Slide 17. Live cells at 55% meet the 50% minimum, forward progression of 2.8 exceeds 2, and 14% abnormal morphology stays below the 15% fail boundary."
-    },
-    {
-      "question": "You are preparing to call RSG to clarify a collection result. Which pieces of information should you have ready?",
-      "choices": [
-        "The ram's name, the collection date, and the breeder's phone number",
-        "The sire and collection identifiers, all four reported values, and the breeder's decision timeline",
-        "The ram's breeding soundness exam score and his age",
-        "The number of straws in storage and the breeding season"
-      ],
-      "answer": 1,
-      "slide": 38,
-      "feedback_correct": "Exactly—you need to identify the animal and collection precisely, provide the full report, and explain when the breeder needs an answer.",
-      "feedback_incorrect": "When contacting RSG about a specific collection, have the sire ID, collection ID, the four reported measurements, and know when the breeder must decide. That ensures a quick and accurate response."
-    },
-    {
-      "question": "A sample has 36 million live cells, 45% live, forward progression of 3 cell lengths per second, and 10% abnormal morphology. What is your first step in advising the owner?",
-      "choices": [
-        "Tell the owner the sample passes because three of four values are good",
-        "Tell the owner the sample fails because 45% live cells are below the 50% minimum",
-        "Contact RSG to clarify how it interprets the 45% live-cell value, since the published guide leaves it unresolved",
-        "Recommend using the sample only for backup breeding because the result is borderline"
-      ],
-      "answer": 2,
-      "slide": 20,
-      "feedback_correct": "Right—the 45% live-cell figure falls between the published pass and fail bands, so you must ask RSG how it classifies that result before advising the breeder.",
-      "feedback_incorrect": "When a reported value falls in a gap between the published criteria, do not guess or average with other values. Contact RSG with the full report and the collection ID to get the correct interpretation before you talk to the owner."
-    },
-    {
-      "question": "You are explaining a frozen-semen post-thaw result to a breeder. Which source should you use to look up how RSG classifies the sample?",
-      "choices": [
-        "The Merck Veterinary Manual chapter on breeding soundness exams",
-        "RSG's published Genetics page with the client pass/fail criteria",
-        "A peer-reviewed article on the freeze-thaw cycle in ram sperm",
-        "The 2026 AETA/CETA convention program"
-      ],
-      "answer": 1,
-      "slide": 15,
-      "feedback_correct": "Perfect—RSG's Genetics page is the resource for understanding how the laboratory classifies frozen semen for clients.",
-      "feedback_incorrect": "Different sources answer different questions. Use RSG's Genetics page for frozen-semen quality criteria, the Merck manual for breeding soundness exam details, and scientific articles for the biology of freezing. Keep your sources clear so your explanation is reliable."
-    },
-    {
-      "question": "A breeder says, \"My ram passed his breeding soundness exam. Does that mean his frozen semen will pass RSG's quality check?\" What is the most accurate response?",
-      "choices": [
-        "Yes, a satisfactory exam always means the frozen straws will pass the laboratory quality check.",
-        "No, a satisfactory exam never correlates with post-thaw quality, so the frozen semen will definitely fail.",
-        "A satisfactory exam is good news about the ram's health and fresh semen on that day, but we still need to check the post-thaw result for the specific collection you plan to use.",
-        "The exam and the post-thaw check measure different things at different times, so I cannot predict the result of the frozen straws without seeing the actual report for your collection."
+        "At stage one, during semen collection in the field",
+        "At stage two, during processing and cryopreservation",
+        "At stage three, when frozen straws are submitted with the submission form",
+        "At stage four, after the sample arrives and evaluation begins"
       ],
       "answer": 3,
-      "slide": 27,
-      "feedback_correct": "Excellent—you acknowledge both records, explain what each one measures, and move the conversation to the evidence the breeder actually needs: the post-thaw report for the straws being used.",
-      "feedback_incorrect": "A satisfactory exam and a passing post-thaw report are independent assessments. The exam does not guarantee the frozen sample will pass, and a failed sample does not mean the exam was wrong. Your answer should recognize both records and ask which collection the breeder plans to use."
-    },
-    {
-      "question": "Five stages of RSG's facility collection process include request, confirmation, intake, collection and quality check, and storage or shipping. At which stage does RSG verify the animal's identity?",
-      "choices": [
-        "During the initial request for collection",
-        "During confirmation of timing and the owner agreement",
-        "During intake, when staff verify the animal's identification and care instructions",
-        "During the quality check immediately after collection"
-      ],
-      "answer": 2,
       "slide": 5,
-      "feedback_correct": "Right—identity verification happens at intake before collection, so there is a documented link between the animal, the collection, and the resulting straws.",
-      "feedback_incorrect": "Proper identification ties the breeder's animal to its collection record and frozen straws. This verification happens at intake, before the collection itself, so that all downstream records connect to the correct animal."
+      "feedback_correct": "Correct—RSG enters the picture at stage four, the laboratory evaluation against their published criteria.",
+      "feedback_incorrect": "RSG's role in the workflow begins at stage four, the laboratory evaluation phase. Stages one through three all happen before RSG receives the sample."
     },
     {
-      "question": "You have a straw identifier and a post-thaw report with 18% abnormal morphology, but the report also shows 35 million live cells, 58% live, and 3 cell lengths per second forward progression. How should you present this result to the breeder?",
+      "question": "What does the freeze-thaw cycle do to semen samples from both rams and bucks?",
       "choices": [
-        "Tell the breeder the sample is good overall because three measurements pass, so morphology is less important.",
-        "Explain that this collection fell outside the lab's limits because abnormal morphology of 18% exceeds the 15% pass threshold, and confirm the collection ID with the breeder.",
-        "Promise the breeder these straws will work for backup breeding even though they did not pass the full check.",
-        "Recommend retesting the sample because one result may have been measured incorrectly."
+        "It improves motility and eliminates morphological defects",
+        "It causes membrane damage, reduced motility, and increased morphological abnormalities",
+        "It has no effect on the sample if cryoprotectants are used correctly",
+        "It strengthens cell viability but reduces progressive movement"
       ],
       "answer": 1,
-      "slide": 19,
-      "feedback_correct": "Correct—you identify the decisive finding, state it plainly, and confirm you are discussing the right collection. This gives the breeder accurate information to plan next steps.",
-      "feedback_incorrect": "One failing criterion means the sample does not meet RSG's published quality check, even if other values are strong. Name the specific criterion that drove the result and use plain language so the breeder understands what it means for their breeding plan."
+      "slide": 12,
+      "feedback_correct": "Exactly—cryopreservation causes membrane damage, reduced motility, and increased abnormalities in every sample, which is why post-thaw standards differ from fresh semen standards.",
+      "feedback_incorrect": "Cryopreservation always causes some degree of damage to semen samples; this happens regardless of species or technique. That's why post-thaw semen is evaluated against post-thaw reference ranges, not fresh semen benchmarks."
+    },
+    {
+      "question": "How do bucks generally differ from rams in their response to the cryopreservation process?",
+      "choices": [
+        "Bucks freeze better because they have higher seminal plasma viscosity",
+        "Rams are more susceptible to cold shock injury than bucks",
+        "Bucks are generally more susceptible to cold shock injury during cryopreservation",
+        "There is no meaningful difference between ram and buck semen response to freezing"
+      ],
+      "answer": 2,
+      "slide": 14,
+      "feedback_correct": "That's right—goat semen differs from ram semen, and bucks are more vulnerable to cold shock injury, which is a form of membrane damage during rapid temperature drops.",
+      "feedback_incorrect": "Goat and ram semen are not interchangeable. Bucks have different seminal plasma composition and are generally more susceptible to cold shock injury, so their post-thaw reference ranges differ from ram ranges."
+    },
+    {
+      "question": "A ram passes his breeding soundness exam with excellent scores, but his frozen semen fails RSG's quality check. What does this outcome tell you about the relationship between these two assessments?",
+      "choices": [
+        "The BSE results were performed incorrectly if the frozen semen fails",
+        "The ram's health status at BSE time predicts his frozen semen quality, so the lab result must be wrong",
+        "Passing a BSE does not predict whether frozen semen will pass RSG's quality check because the assessments measure different things",
+        "The frozen semen failed because the animal's genetics are poor for cryopreservation"
+      ],
+      "answer": 2,
+      "slide": 26,
+      "feedback_correct": "Perfect—this is the core distinction of the course. A BSE evaluates the living animal and fresh semen; a quality check evaluates what survived the freeze-thaw cycle. One result does not predict the other.",
+      "feedback_incorrect": "A BSE evaluates the living animal and fresh semen, while a quality check evaluates what survived cryopreservation. These are separate assessments with different purposes and methods, so passing one does not guarantee passing the other."
+    },
+    {
+      "question": "You receive a frozen semen evaluation result showing 45% live cells when all other criteria clearly meet RSG's published standards. What is the correct professional response?",
+      "choices": [
+        "Call the breeder immediately and report the sample as passing because most criteria are met",
+        "Flag the case for Dr. Thompson's clinical review and hold the disposition until you have his input",
+        "Report the sample as failing because 45% viability is a clear failure",
+        "Request that the sample be re-processed and re-evaluated since this single ambiguous finding requires a second test"
+      ],
+      "answer": 1,
+      "slide": 20,
+      "feedback_correct": "Exactly correct—a borderline result is not a failure of your knowledge; it's the right clinical move to flag it for Dr. Thompson before communicating a final answer to the breeder.",
+      "feedback_incorrect": "When a result sits outside the clear pass/fail bands, holding the disposition and routing the case to Dr. Thompson is the correct professional conduct. This protects both the breeder and your clinical credibility."
+    },
+    {
+      "question": "A breeder calls and says, \"My ram passed his breeding soundness exam—does that mean his frozen semen will pass RSG's quality check?\" What should your response acknowledge?",
+      "choices": [
+        "Yes, a BSE pass predicts frozen semen quality, so his sample should perform well",
+        "Probably yes, but frozen semen occasionally fails for unpredictable reasons",
+        "These are two separate assessments with different purposes and methods, so passing one does not predict the outcome of the other",
+        "It depends on how recently the BSE was performed and whether the sample was collected immediately after"
+      ],
+      "answer": 2,
+      "slide": 33,
+      "feedback_correct": "That's the right answer—your response must clearly explain that BSE and frozen semen quality checks are two separate assessments and one result does not predict the other.",
+      "feedback_incorrect": "The breeder's assumption is understandable but clinically incorrect. A BSE evaluates the living animal under fresh semen conditions; a quality check evaluates what survived freeze-thaw. These are fundamentally different assessments."
+    },
+    {
+      "question": "According to RSG's partnering model, who holds primary responsibility for managing the client relationship and communicating final results to the breeder?",
+      "choices": [
+        "Dr. Thompson communicates all results directly to the breeder to ensure clinical accuracy",
+        "The submitting veterinarian manages the client relationship; RSG evaluates the sample and provides input on complex cases",
+        "RSG and the submitting veterinarian share equal responsibility for all breeder communications",
+        "The AI center that processed the sample communicates results since they handled the cryopreservation"
+      ],
+      "answer": 1,
+      "slide": 36,
+      "feedback_correct": "Correct—this is a working clinical partnership where RSG evaluates the sample and you manage the client relationship and communicate results.",
+      "feedback_incorrect": "The partnership model divides roles: RSG provides the laboratory evaluation and expert review on complex cases, but you as the submitting veterinarian maintain the primary client relationship and communicate results."
+    },
+    {
+      "question": "Before you submit your first case to RSG, what three concrete action steps should you complete?",
+      "choices": [
+        "Complete a full breeding soundness exam on the animal, contact Dr. Thompson for pre-approval, and obtain a fresh semen sample for comparison",
+        "Bookmark RSG's reference pages, register for an educational Zoom meeting, and establish your process for routing borderline cases",
+        "Submit a practice case, attend CETA 2026, and schedule a consultation call with Dr. Thompson",
+        "Review all published research on cryopreservation, purchase laboratory equipment, and develop your own quality standards"
+      ],
+      "answer": 1,
+      "slide": 40,
+      "feedback_correct": "Exactly right—these three steps prepare you operationally before you're in the middle of an actual evaluation and need the resources.",
+      "feedback_incorrect": "The three action steps are practical and focused: bookmark RSG's working reference pages, register for a Zoom meeting to deepen your knowledge, and decide in advance how you'll handle borderline cases before one lands on your desk."
     }
   ]
 }
