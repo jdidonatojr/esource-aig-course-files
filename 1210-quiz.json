@@ -6,134 +6,134 @@
   },
   "questions": [
     {
-      "question": "What are the three core evaluation parameters that RSG uses to assess frozen-thawed semen?",
+      "question": "What are the three core evaluation parameters that RSG uses to assess frozen-thawed semen quality?",
       "choices": [
         "Progressive motility, morphology, and viability",
         "Fresh motility, morphology, and cold shock resistance",
-        "Progressive motility, breed type, and thermotolerance",
-        "Viability, age of sample, and processing method"
+        "Progressive motility, temperature tolerance, and breeding capacity",
+        "Viability, morphology, and libido assessment"
       ],
       "answer": 0,
       "slide": 11,
       "feedback_correct": "Exactly right—progressive motility, morphology, and viability are the three parameters RSG evaluates together on every sample.",
-      "feedback_incorrect": "These parameters need to be evaluated together, not individually. Progressive motility (forward movement), morphology (cell structure), and viability (live-to-dead ratio) are what RSG actually measures."
+      "feedback_incorrect": "RSG's criteria focus on what survives the freeze-thaw cycle in the sample itself. Fresh semen parameters, cold shock resistance, temperature tolerance, and libido assessment are measured in a breeding soundness exam, not in a frozen semen quality check."
     },
     {
-      "question": "RSG's primary focus as a laboratory is on evaluating what specific sample type?",
+      "question": "What does the freeze-thaw cycle do to a semen sample?",
       "choices": [
-        "Fresh semen from all livestock species",
-        "Frozen semen from rams and bucks only",
-        "Both fresh and frozen semen from equine and small ruminants",
-        "Breeding soundness exams and frozen semen quality checks"
-      ],
-      "answer": 1,
-      "slide": 4,
-      "feedback_correct": "That's correct—RSG's narrow focus on frozen small ruminant semen is by design and allows them to build criteria specific to post-thaw biology.",
-      "feedback_incorrect": "RSG has a very specific niche: they evaluate only frozen semen from rams and bucks, not fresh semen or other species. This focused scope is their clinical strength."
-    },
-    {
-      "question": "At what point in the five-stage RSG workflow does the laboratory's evaluation actually begin?",
-      "choices": [
-        "At stage one, during semen collection in the field",
-        "At stage two, during processing and cryopreservation",
-        "At stage three, when frozen straws are submitted with the submission form",
-        "At stage four, after the sample arrives and evaluation begins"
-      ],
-      "answer": 3,
-      "slide": 5,
-      "feedback_correct": "Correct—RSG enters the picture at stage four, the laboratory evaluation against their published criteria.",
-      "feedback_incorrect": "RSG's role in the workflow begins at stage four, the laboratory evaluation phase. Stages one through three all happen before RSG receives the sample."
-    },
-    {
-      "question": "What does the freeze-thaw cycle do to semen samples from both rams and bucks?",
-      "choices": [
-        "It improves motility and eliminates morphological defects",
+        "It improves cell structure and increases motility in all samples",
         "It causes membrane damage, reduced motility, and increased morphological abnormalities",
-        "It has no effect on the sample if cryoprotectants are used correctly",
-        "It strengthens cell viability but reduces progressive movement"
+        "It has no effect on the sample if the animal passed his breeding soundness exam",
+        "It strengthens only the cells that will produce offspring"
       ],
       "answer": 1,
       "slide": 12,
-      "feedback_correct": "Exactly—cryopreservation causes membrane damage, reduced motility, and increased abnormalities in every sample, which is why post-thaw standards differ from fresh semen standards.",
-      "feedback_incorrect": "Cryopreservation always causes some degree of damage to semen samples; this happens regardless of species or technique. That's why post-thaw semen is evaluated against post-thaw reference ranges, not fresh semen benchmarks."
+      "feedback_correct": "That's correct—cryopreservation causes membrane damage, reduced motility, and increased morphological abnormalities in every sample, which is why post-thaw samples are evaluated against different standards than fresh semen.",
+      "feedback_incorrect": "The freeze-thaw cycle introduces predictable injury to all samples regardless of the animal's health or BSE results. This is why post-thaw semen cannot be held to fresh semen benchmarks and why RSG's criteria are specifically calibrated to post-thaw biology."
     },
     {
-      "question": "How do bucks generally differ from rams in their response to the cryopreservation process?",
+      "question": "According to the course, which of the following is a responsibility of the submitting veterinarian in the RSG workflow?",
       "choices": [
-        "Bucks freeze better because they have higher seminal plasma viscosity",
-        "Rams are more susceptible to cold shock injury than bucks",
-        "Bucks are generally more susceptible to cold shock injury during cryopreservation",
-        "There is no meaningful difference between ram and buck semen response to freezing"
-      ],
-      "answer": 2,
-      "slide": 14,
-      "feedback_correct": "That's right—goat semen differs from ram semen, and bucks are more vulnerable to cold shock injury, which is a form of membrane damage during rapid temperature drops.",
-      "feedback_incorrect": "Goat and ram semen are not interchangeable. Bucks have different seminal plasma composition and are generally more susceptible to cold shock injury, so their post-thaw reference ranges differ from ram ranges."
-    },
-    {
-      "question": "A ram passes his breeding soundness exam with excellent scores, but his frozen semen fails RSG's quality check. What does this outcome tell you about the relationship between these two assessments?",
-      "choices": [
-        "The BSE results were performed incorrectly if the frozen semen fails",
-        "The ram's health status at BSE time predicts his frozen semen quality, so the lab result must be wrong",
-        "Passing a BSE does not predict whether frozen semen will pass RSG's quality check because the assessments measure different things",
-        "The frozen semen failed because the animal's genetics are poor for cryopreservation"
-      ],
-      "answer": 2,
-      "slide": 26,
-      "feedback_correct": "Perfect—this is the core distinction of the course. A BSE evaluates the living animal and fresh semen; a quality check evaluates what survived the freeze-thaw cycle. One result does not predict the other.",
-      "feedback_incorrect": "A BSE evaluates the living animal and fresh semen, while a quality check evaluates what survived cryopreservation. These are separate assessments with different purposes and methods, so passing one does not guarantee passing the other."
-    },
-    {
-      "question": "You receive a frozen semen evaluation result showing 45% live cells when all other criteria clearly meet RSG's published standards. What is the correct professional response?",
-      "choices": [
-        "Call the breeder immediately and report the sample as passing because most criteria are met",
-        "Flag the case for Dr. Thompson's clinical review and hold the disposition until you have his input",
-        "Report the sample as failing because 45% viability is a clear failure",
-        "Request that the sample be re-processed and re-evaluated since this single ambiguous finding requires a second test"
+        "Processing and cryopreservation of the semen at a licensed AI center",
+        "Semen collection in the field and ensuring proper submission documentation",
+        "Laboratory evaluation of the sample against RSG's published criteria",
+        "Deciding whether a borderline result passes or fails based on clinical judgment"
       ],
       "answer": 1,
+      "slide": 5,
+      "feedback_correct": "Yes—stage one of the workflow is semen collection in the field by the submitting veterinarian, and the course emphasizes that accurate submission documentation is part of the clinical work.",
+      "feedback_incorrect": "Processing and cryopreservation happen at a licensed AI center (stage two), and laboratory evaluation is RSG's responsibility (stage four). The submitting veterinarian does not make the final pass/fail call on borderline cases—that is Dr. Thompson's role."
+    },
+    {
+      "question": "What does RSG specialize in?",
+      "choices": [
+        "Evaluating fresh semen and performing breeding soundness exams on all livestock species",
+        "Processing and cryopreserving semen at AI centers",
+        "Evaluating frozen semen from rams and bucks exclusively",
+        "General reproductive laboratory services for all small ruminant veterinary needs"
+      ],
+      "answer": 2,
+      "slide": 4,
+      "feedback_correct": "That's right—RSG's narrow focus on evaluating frozen semen from rams and bucks is a clinical strength because their criteria are calibrated specifically to post-thaw small ruminant biology.",
+      "feedback_incorrect": "RSG does not evaluate fresh semen, does not perform breeding soundness exams, and does not work outside the small ruminant frozen semen space. This specialized focus, by design, allows their quality standards to be precise for exactly this application."
+    },
+    {
+      "question": "How do breeders most commonly misunderstand the relationship between a breeding soundness exam result and a frozen semen quality check result?",
+      "choices": [
+        "They believe a failed BSE means the frozen semen will definitely fail",
+        "They assume a passing BSE guarantees that frozen semen will pass the RSG quality check",
+        "They think the two assessments measure the same thing in different ways",
+        "They believe frozen semen quality depends only on the animal's current health status"
+      ],
+      "answer": 1,
+      "slide": 27,
+      "feedback_correct": "Correct—the course emphasizes that this assumption is clinically incorrect and must be addressed directly in breeder conversations because the two assessments evaluate different subjects with different methods.",
+      "feedback_incorrect": "While the two assessments can point in different directions in both directions, the most common breeder assumption is that passing the BSE predicts a passing frozen semen result. The course teaches you to address this assumption directly rather than redirect it."
+    },
+    {
+      "question": "A breeding soundness exam evaluates which of the following?",
+      "choices": [
+        "The frozen-thawed sample under post-thaw conditions after cryopreservation",
+        "The living animal including physical examination, libido, and fresh semen analysis under field or clinic conditions",
+        "The animal's genetic capacity for reproduction based solely on morphology",
+        "Whether the sample will survive the freeze-thaw cycle"
+      ],
+      "answer": 1,
+      "slide": 24,
+      "feedback_correct": "Exactly—a BSE evaluates the living animal with fresh semen under field or clinic conditions, which is completely different from evaluating what survived the freeze-thaw cycle.",
+      "feedback_incorrect": "A frozen semen quality check evaluates the cryopreserved sample under post-thaw conditions, not the living animal. These are two separate assessments with different purposes, methods, and pass/fail criteria."
+    },
+    {
+      "question": "When you encounter a sample with a viability of 45% when all other RSG criteria are met, what should you do?",
+      "choices": [
+        "Tell the breeder it passes because most criteria were met",
+        "Make a clinical judgment call and assign either a pass or fail based on your experience",
+        "Flag the case for Dr. Thompson's review and hold the disposition until you receive his input",
+        "Tell the breeder it fails because viability is below threshold"
+      ],
+      "answer": 2,
       "slide": 20,
-      "feedback_correct": "Exactly correct—a borderline result is not a failure of your knowledge; it's the right clinical move to flag it for Dr. Thompson before communicating a final answer to the breeder.",
-      "feedback_incorrect": "When a result sits outside the clear pass/fail bands, holding the disposition and routing the case to Dr. Thompson is the correct professional conduct. This protects both the breeder and your clinical credibility."
+      "feedback_correct": "That's the correct professional response—borderline cases sit outside the clear pass/fail bands, and routing them to Dr. Thompson for specialist review is the right clinical move, not a failure of knowledge.",
+      "feedback_incorrect": "Borderline cases cannot be called based on partial criteria or clinical judgment alone. Flagging to Dr. Thompson early, before communicating a result to the breeder, is what protects both the breeder and your professional standing."
     },
     {
-      "question": "A breeder calls and says, \"My ram passed his breeding soundness exam—does that mean his frozen semen will pass RSG's quality check?\" What should your response acknowledge?",
+      "question": "According to the course, what should you do before submitting your first case to RSG?",
       "choices": [
-        "Yes, a BSE pass predicts frozen semen quality, so his sample should perform well",
-        "Probably yes, but frozen semen occasionally fails for unpredictable reasons",
-        "These are two separate assessments with different purposes and methods, so passing one does not predict the outcome of the other",
-        "It depends on how recently the BSE was performed and whether the sample was collected immediately after"
-      ],
-      "answer": 2,
-      "slide": 33,
-      "feedback_correct": "That's the right answer—your response must clearly explain that BSE and frozen semen quality checks are two separate assessments and one result does not predict the other.",
-      "feedback_incorrect": "The breeder's assumption is understandable but clinically incorrect. A BSE evaluates the living animal under fresh semen conditions; a quality check evaluates what survived freeze-thaw. These are fundamentally different assessments."
-    },
-    {
-      "question": "According to RSG's partnering model, who holds primary responsibility for managing the client relationship and communicating final results to the breeder?",
-      "choices": [
-        "Dr. Thompson communicates all results directly to the breeder to ensure clinical accuracy",
-        "The submitting veterinarian manages the client relationship; RSG evaluates the sample and provides input on complex cases",
-        "RSG and the submitting veterinarian share equal responsibility for all breeder communications",
-        "The AI center that processed the sample communicates results since they handled the cryopreservation"
-      ],
-      "answer": 1,
-      "slide": 36,
-      "feedback_correct": "Correct—this is a working clinical partnership where RSG evaluates the sample and you manage the client relationship and communicate results.",
-      "feedback_incorrect": "The partnership model divides roles: RSG provides the laboratory evaluation and expert review on complex cases, but you as the submitting veterinarian maintain the primary client relationship and communicate results."
-    },
-    {
-      "question": "Before you submit your first case to RSG, what three concrete action steps should you complete?",
-      "choices": [
-        "Complete a full breeding soundness exam on the animal, contact Dr. Thompson for pre-approval, and obtain a fresh semen sample for comparison",
-        "Bookmark RSG's reference pages, register for an educational Zoom meeting, and establish your process for routing borderline cases",
-        "Submit a practice case, attend CETA 2026, and schedule a consultation call with Dr. Thompson",
-        "Review all published research on cryopreservation, purchase laboratory equipment, and develop your own quality standards"
+        "Wait until you receive your first borderline result before learning how to handle escalation",
+        "Bookmark RSG's Genetics and Semen Collection pages, register for an RSG educational Zoom meeting, and decide how you will route borderline cases",
+        "Submit several cases first to build experience, then ask questions if problems arise",
+        "Contact Dr. Thompson immediately to discuss your first case before submitting it"
       ],
       "answer": 1,
       "slide": 40,
-      "feedback_correct": "Exactly right—these three steps prepare you operationally before you're in the middle of an actual evaluation and need the resources.",
-      "feedback_incorrect": "The three action steps are practical and focused: bookmark RSG's working reference pages, register for a Zoom meeting to deepen your knowledge, and decide in advance how you'll handle borderline cases before one lands on your desk."
+      "feedback_correct": "Exactly right—the course provides three specific action steps to take before your first submission so you have the resources and processes in place from the start.",
+      "feedback_incorrect": "The course emphasizes preparing operationally before your first case, not after issues arise. Having your references bookmarked, knowing how to access continuing education, and establishing your escalation process in advance makes the partnership work smoothly from the beginning."
+    },
+    {
+      "question": "Why should you attribute RSG's quality criteria directly to RSG rather than blending them with independent research findings in breeder conversations?",
+      "choices": [
+        "Because independent research is not scientifically valid",
+        "Because RSG's criteria are always more conservative than other sources",
+        "Because RSG's published criteria are RSG's criteria, and blending multiple sources creates attribution confusion that undermines the clarity of the determination",
+        "Because breeders are not interested in hearing about research literature"
+      ],
+      "answer": 2,
+      "slide": 15,
+      "feedback_correct": "That's the right answer—attribution discipline protects the integrity of the result by keeping the source of the standard clear and preventing the breeder from wondering which authority is actually driving the decision.",
+      "feedback_incorrect": "Independent research supports and contextualizes RSG's standards, but it comes from different sources with different authors and different scopes. Maintaining clear attribution keeps the breeder conversation grounded in a consistent, documented standard."
+    },
+    {
+      "question": "When delivering a clear pass or fail result to a breeder, what approach should you use?",
+      "choices": [
+        "Use hedge stacking—layer qualified language so the breeder understands there is some uncertainty",
+        "State the result directly, attribute it to RSG's published standards, explain what it means for sample usability in plain language, and avoid hedge stacking",
+        "Lead with technical measurement details before explaining what the result means",
+        "Tell the breeder the result but explain that another evaluation might show something different"
+      ],
+      "answer": 1,
+      "slide": 31,
+      "feedback_correct": "That's correct—direct, clear communication with proper attribution and plain-language explanation of usability helps the breeder understand and act on the result without confusion.",
+      "feedback_incorrect": "Hedge stacking—layering qualified language on top of more qualified language—actually increases breeder confusion about whether they received a pass or fail. Clarity and directness are what allow breeders to make confident decisions about their animals."
     }
   ]
 }
