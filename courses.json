@@ -612,43 +612,35 @@
     ]
   },
   "1210": {
-    "id": "what_does_quality_really_mean_for_frozen_ram_and_buck_semen",
-    "title": "What Does Quality Really Mean for Frozen Ram and Buck Semen",
+    "id": "an_introduction_to_establishing_quality_for_frozen_ram_and_buck_semen",
+    "title": "An Introduction to Establishing Quality for Frozen Ram and Buck Semen",
     "totalSlides": 43,
-    "pdfUrl": "https://raw.githubusercontent.com/jdidonatojr/esource-aig-course-files/main/1210-What-Does-Quality-Really-Mean-for-Frozen-Ram-and-Buck-Semen.pdf",
-    "firstMessage": "Welcome to What Does Quality Really Mean for Frozen Ram and Buck Semen. Are you ready to begin?",
+    "pdfUrl": "https://raw.githubusercontent.com/jdidonatojr/esource-aig-course-files/main/1210-An-Introduction-to-Establishing-Quality-for-Frozen-Ram-and-Buck-Semen.pdf",
+    "firstMessage": "Welcome to An Introduction to Establishing Quality for Frozen Ram and Buck Semen. Are you ready to begin?",
     "sections": [
       {
-        "label": "Introduction and Objectives (slides 1-2)",
+        "label": "Introduction and Overview (slides 1-9)",
         "startSlide": 1
       },
       {
-        "label": "RSG Background and Workflow (slides 3-9)",
-        "startSlide": 3
-      },
-      {
-        "label": "Frozen Semen Science (slides 10-16)",
+        "label": "Science of Frozen Semen (slides 10-16)",
         "startSlide": 10
       },
       {
-        "label": "Quality Standards and Evaluation (slides 17-22)",
+        "label": "Interpreting Quality Criteria (slides 17-22)",
         "startSlide": 17
       },
       {
-        "label": "BSE versus Quality Assessment (slides 23-28)",
+        "label": "Breeding Soundness vs. Quality Check (slides 23-28)",
         "startSlide": 23
       },
       {
-        "label": "Communicating Results to Breeders (slides 29-34)",
+        "label": "Communicating with Breeders (slides 29-34)",
         "startSlide": 29
       },
       {
-        "label": "Partnering with RSG (slides 35-40)",
+        "label": "Resources and Next Steps (slides 35-43)",
         "startSlide": 35
-      },
-      {
-        "label": "Final Readiness and Next Steps (slides 41-43)",
-        "startSlide": 41
       }
     ]
   }
