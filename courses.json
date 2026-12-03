@@ -619,27 +619,31 @@
     "firstMessage": "Welcome to An Introduction to Quality Standards for Frozen Ram and Buck Semen. Are you ready to begin?",
     "sections": [
       {
-        "label": "Introduction and Course Overview (slides 1-9)",
+        "label": "Introduction and Course Overview (slides 1-3)",
         "startSlide": 1
       },
       {
-        "label": "The Science of Frozen Semen (slides 10-16)",
+        "label": "RSG Organization and Workflow (slides 4-9)",
+        "startSlide": 4
+      },
+      {
+        "label": "Frozen Semen Science (slides 10-16)",
         "startSlide": 10
       },
       {
-        "label": "RSG Quality Standards and Assessment (slides 17-22)",
+        "label": "Quality Standards Application (slides 17-22)",
         "startSlide": 17
       },
       {
-        "label": "BSE Versus Quality Check (slides 23-28)",
+        "label": "BSE vs. Quality Assessment (slides 23-28)",
         "startSlide": 23
       },
       {
-        "label": "Communicating Results to Breeders (slides 29-34)",
+        "label": "Breeder Communication (slides 29-34)",
         "startSlide": 29
       },
       {
-        "label": "Partnering with RSG Operationally (slides 35-41)",
+        "label": "Practical Partnership and Resources (slides 35-41)",
         "startSlide": 35
       },
       {
