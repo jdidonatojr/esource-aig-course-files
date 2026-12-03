@@ -612,35 +612,39 @@
     ]
   },
   "1210": {
-    "id": "an_introduction_to_establishing_quality_for_frozen_ram_and_buck_semen",
-    "title": "An Introduction to Establishing Quality for Frozen Ram and Buck Semen",
+    "id": "an_introduction_to_quality_standards_for_frozen_ram_and_buck_semen",
+    "title": "An Introduction to Quality Standards for Frozen Ram and Buck Semen",
     "totalSlides": 43,
-    "pdfUrl": "https://raw.githubusercontent.com/jdidonatojr/esource-aig-course-files/main/1210-An-Introduction-to-Establishing-Quality-for-Frozen-Ram-and-Buck-Semen.pdf",
-    "firstMessage": "Welcome to An Introduction to Establishing Quality for Frozen Ram and Buck Semen. Are you ready to begin?",
+    "pdfUrl": "https://raw.githubusercontent.com/jdidonatojr/esource-aig-course-files/main/1210-An-Introduction-to-Quality-Standards-for-Frozen-Ram-and-Buck-Semen.pdf",
+    "firstMessage": "Welcome to An Introduction to Quality Standards for Frozen Ram and Buck Semen. Are you ready to begin?",
     "sections": [
       {
-        "label": "Introduction and Overview (slides 1-9)",
+        "label": "Introduction and Course Overview (slides 1-9)",
         "startSlide": 1
       },
       {
-        "label": "Science of Frozen Semen (slides 10-16)",
+        "label": "The Science of Frozen Semen (slides 10-16)",
         "startSlide": 10
       },
       {
-        "label": "Interpreting Quality Criteria (slides 17-22)",
+        "label": "RSG Quality Standards and Assessment (slides 17-22)",
         "startSlide": 17
       },
       {
-        "label": "Breeding Soundness vs. Quality Check (slides 23-28)",
+        "label": "BSE Versus Quality Check (slides 23-28)",
         "startSlide": 23
       },
       {
-        "label": "Communicating with Breeders (slides 29-34)",
+        "label": "Communicating Results to Breeders (slides 29-34)",
         "startSlide": 29
       },
       {
-        "label": "Resources and Next Steps (slides 35-43)",
+        "label": "Partnering with RSG Operationally (slides 35-41)",
         "startSlide": 35
+      },
+      {
+        "label": "Course Completion and Next Steps (slides 42-43)",
+        "startSlide": 42
       }
     ]
   }
