@@ -1,0 +1,139 @@
+{
+  "brand": {
+    "title": "ESourceAIG (Production)",
+    "subtitle": "Knowledge Check — Introduction to Small Ruminant Embryology RSG Demo",
+    "color": "#1a73e8"
+  },
+  "questions": [
+    {
+      "question": "What is the temperature target for the microscope warm plate when the room temperature is between 25 and 30 degrees Celsius?",
+      "choices": [
+        "35 degrees C",
+        "Room temperature is acceptable",
+        "20 degrees C",
+        "30 degrees C regardless of room temperature"
+      ],
+      "answer": 1,
+      "slide": 8,
+      "feedback_correct": "That's right — when your room is already in the 25-30 degree range, ambient temperature works fine for the microscope warm plate.",
+      "feedback_incorrect": "When the room is already between 25 and 30 degrees C, you don't need to warm the plate separately. The slide notes that room temperature is acceptable in that case, which saves equipment strain and simplifies your setup."
+    },
+    {
+      "question": "How many baths are required in the RSG IETS washing protocol for export?",
+      "choices": [
+        "5 washes total",
+        "12 baths total: 5 washes, 2 trypsin, 5 washes",
+        "7 baths with trypsin only",
+        "10 protein-free PBS washes"
+      ],
+      "answer": 1,
+      "slide": 36,
+      "feedback_correct": "Exactly — the standard RSG protocol is 5 washes, 2 trypsin baths, then 5 more washes for a total of 12 baths.",
+      "feedback_incorrect": "The RSG standard for export washing is specific: 5 washes, then 2 trypsin baths, then 5 more washes. That 12-bath sequence is not interchangeable, and it matters for biosecurity certification."
+    },
+    {
+      "question": "What is the maximum total time an embryo should spend in EG cryoprotectant before loading into a straw?",
+      "choices": [
+        "3 minutes",
+        "7 minutes",
+        "15-20 minutes",
+        "30 minutes"
+      ],
+      "answer": 1,
+      "slide": 29,
+      "feedback_correct": "That's correct — total time in EG is 7 minutes, though that target adjusts slightly with temperature changes.",
+      "feedback_incorrect": "EG exposure is tightly timed at 7 minutes total, which is much shorter than glycerol exposure. Glycerol embryos require 15-20 minutes because glycerol is a larger molecule and needs more time for equilibration."
+    },
+    {
+      "question": "Which two disease organisms cannot be removed from an embryo by IETS washing and trypsin treatment?",
+      "choices": [
+        "Brucella ovis and Mycobacterium bovis",
+        "Coxiella burnetii and Campylobacter fetus",
+        "Brucella ovis and Coxiella burnetii",
+        "Toxoplasma gondii and Brucella abortus"
+      ],
+      "answer": 2,
+      "slide": 38,
+      "feedback_correct": "Correct — both Brucella ovis and Coxiella burnetii persist through washing, so control must come through donor and ram testing, not treatment.",
+      "feedback_incorrect": "Brucella ovis and Coxiella burnetii are the two organisms specifically noted as not removable by washing. The control strategy for these is testing before the flush, not washing afterward."
+    },
+    {
+      "question": "At a day 6.5 flush, what is the minimum viable stage and what is the rule about freezing embryos at this stage?",
+      "choices": [
+        "Stage 3 is minimum viable; freeze only Code 1 embryos",
+        "Stage 4 (morula) is minimum viable; do not freeze below Code 2",
+        "Stage 5 is minimum viable; must be Code 1 only",
+        "Stage 6 is minimum viable; Code 2 or better"
+      ],
+      "answer": 1,
+      "slide": 18,
+      "feedback_correct": "Exactly — Stage 4 morula is the minimum at day 6.5, and the rule is clear: do not freeze below Code 2 at this stage.",
+      "feedback_incorrect": "The slide states that Stage 4 is the minimum viable stage at a day 6.5 flush, and the rule is to not freeze embryos below Code 2. Earlier stages have not developed enough to reliably survive transfer or freezing."
+    },
+    {
+      "question": "What must you do before moving EG embryos into the cryoprotectant, and why does it matter?",
+      "choices": [
+        "Pre-warm them for 2 minutes in holding media",
+        "Confirm zona pellucida thickness under high magnification",
+        "Move them into EG with minimal hold media and start the timer immediately",
+        "Rinse them through three separate wells to remove debris"
+      ],
+      "answer": 2,
+      "slide": 29,
+      "feedback_correct": "Right — minimal hold media carry-over keeps contamination low and starting the timer immediately is critical because your total EG window is only 7 minutes.",
+      "feedback_incorrect": "When you move embryos into EG, you want to minimize the amount of hold media coming with them, and you must start timing the moment they enter the EG dish. That 7-minute window is active and controlled, so the timer starts the action."
+    },
+    {
+      "question": "An early morula is 16 to 32 cells with no tight fusion visible. How should you classify it at a day 6.5 flush and why?",
+      "choices": [
+        "Stage 3 early morula; it is viable if Code 1",
+        "Stage 4 morula; acceptable for freezing if Code 2",
+        "Treat it as a degenerate unless compaction is clearly underway; lack of compaction by day 6.5 indicates it will not perform reliably",
+        "Stage 2 arrested embryo; always discard"
+      ],
+      "answer": 2,
+      "slide": 17,
+      "feedback_correct": "That's the right clinical judgment — an embryo without compaction by day 6.5 has lost its developmental window, so the default is to treat it as non-viable unless you can clearly see compaction beginning.",
+      "feedback_incorrect": "The slide notes that an early morula without clear compaction should be treated as a degenerate at day 6.5. This is not a harsh call — it reflects the biological reality that the embryo has not kept pace developmentally and is unlikely to perform in a recipient."
+    },
+    {
+      "question": "You have identified an empty zona pellucida in your flush dish. What should your next action be?",
+      "choices": [
+        "Note it and move on; the embryo has hatched and is not useful",
+        "Look carefully in the area around the empty zona for a Stage 9 ICM that may be nearby and easily overlooked",
+        "Discard it and check your search technique",
+        "Place it in well 1 for further evaluation under higher magnification"
+      ],
+      "answer": 1,
+      "slide": 23,
+      "feedback_correct": "Exactly right — an empty zona is a flag to search the surrounding area carefully, because the ICM from a Stage 9 can appear as a nondescript clump of cells that is easy to miss.",
+      "feedback_incorrect": "An empty zona is actually a useful signal in your search. The Stage 9 embryo that hatched has an ICM somewhere nearby, and it often appears as an irregular clump that blends into the background. Active searching around the empty zona can recover an embryo you might otherwise lose."
+    },
+    {
+      "question": "You are preparing to thaw a glycerol embryo and a colleague asks why you need a 4-step thaw kit instead of going straight to holding media like you would with EG. How do you explain the difference?",
+      "choices": [
+        "Glycerol embryos are more fragile and need a longer total thaw time",
+        "Glycerol is a larger molecule than EG and must be removed gradually to prevent osmotic shock to the embryo",
+        "The 4-step kit contains antibiotics that EG embryos do not need",
+        "The RSG standard requires different protocols based on the age of the embryo"
+      ],
+      "answer": 1,
+      "slide": 34,
+      "feedback_correct": "That's the right explanation — glycerol's molecular size means you must step it down gradually, not remove it all at once, to protect the embryo from osmotic damage.",
+      "feedback_incorrect": "Glycerol is a larger molecule than EG, which means it cannot be removed as quickly without causing osmotic shock to the embryo. The 4-step thaw over 20 minutes allows the glycerol to exit gradually while the embryo adjusts, protecting cell integrity."
+    },
+    {
+      "question": "You have just found 3 embryos graded 6-1, 2 embryos graded 5-1, and 1 embryo graded 7-1 on a day 6.5 flush. Which embryo requires a specific step before freezing, and what is that step?",
+      "choices": [
+        "The 6-1 embryos require sucrose shrinkage because they are already expanded",
+        "The 7-1 embryo requires sucrose shrinkage before freezing, unless it is close to hatching in which case it should be transferred fresh",
+        "The 5-1 embryos cannot be frozen and must be transferred fresh",
+        "All expanded blastocysts require pre-freezing in holding media for 5 minutes"
+      ],
+      "answer": 1,
+      "slide": 21,
+      "feedback_correct": "Correct — Stage 7 expanded blastocysts need sucrose shrinkage before freezing to reduce ice crystal risk in the expanded volume, but if the embryo is already close to hatching, it should go fresh instead.",
+      "feedback_incorrect": "Stage 7 embryos are expanded, which means they carry more fluid volume and risk ice crystal formation during freezing. The sucrose shrinkage step addresses that risk, but only if the embryo has not yet begun to approach hatching — in which case fresh transfer is the right choice."
+    }
+  ]
+}
