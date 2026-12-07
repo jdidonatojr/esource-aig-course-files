@@ -651,5 +651,38 @@
         "startSlide": 42
       }
     ]
+  },
+  "1220": {
+    "id": "introduction_to_small_ruminant_embryology_rsg_demo",
+    "title": "Introduction to Small Ruminant Embryology RSG Demo",
+    "totalSlides": 42,
+    "pdfUrl": "https://raw.githubusercontent.com/jdidonatojr/esource-aig-course-files/main/1220-Introduction-to-Small-Ruminant-Embryology-RSG-Demo.pdf",
+    "firstMessage": "Welcome to Introduction to Small Ruminant Embryology RSG Demo. Are you ready to begin?",
+    "sections": [
+      {
+        "label": "Introduction and Responsibilities (slides 1-6)",
+        "startSlide": 1
+      },
+      {
+        "label": "Workspace Setup and Preparation (slides 7-13)",
+        "startSlide": 7
+      },
+      {
+        "label": "IETS Staging System (slides 14-26)",
+        "startSlide": 14
+      },
+      {
+        "label": "Freeze Planning and Protocols (slides 27-35)",
+        "startSlide": 27
+      },
+      {
+        "label": "Export Washing and Certification (slides 36-39)",
+        "startSlide": 36
+      },
+      {
+        "label": "Final Activities and Conclusion (slides 40-42)",
+        "startSlide": 40
+      }
+    ]
   }
 }
