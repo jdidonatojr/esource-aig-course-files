@@ -6,7 +6,7 @@
   },
   "questions": [
     {
-      "question": "What is the temperature target for the microscope warm plate when the room temperature is between 25 and 30 degrees Celsius?",
+      "question": "What is the target temperature for the microscope warm plate when the room temperature is between 25 and 30 degrees Celsius?",
       "choices": [
         "35 degrees C",
         "Room temperature is acceptable",
@@ -15,125 +15,125 @@
       ],
       "answer": 1,
       "slide": 8,
-      "feedback_correct": "That's right — when your room is already in the 25-30 degree range, ambient temperature works fine for the microscope warm plate.",
-      "feedback_incorrect": "When the room is already between 25 and 30 degrees C, you don't need to warm the plate separately. The slide notes that room temperature is acceptable in that case, which saves equipment strain and simplifies your setup."
+      "feedback_correct": "That's right—when your room is already between 25 and 30 degrees C, ambient temperature works fine for the warm plate.",
+      "feedback_incorrect": "The warm plate runs at 30 degrees C normally, but if your room is already in the 25–30 degree range, you can use ambient temperature instead to avoid extra equipment strain."
     },
     {
-      "question": "How many baths are required in the RSG IETS washing protocol for export?",
+      "question": "Which embryo stage is the minimum viable stage at a day 6.5 flush?",
       "choices": [
-        "5 washes total",
-        "12 baths total: 5 washes, 2 trypsin, 5 washes",
-        "7 baths with trypsin only",
-        "10 protein-free PBS washes"
-      ],
-      "answer": 1,
-      "slide": 36,
-      "feedback_correct": "Exactly — the standard RSG protocol is 5 washes, 2 trypsin baths, then 5 more washes for a total of 12 baths.",
-      "feedback_incorrect": "The RSG standard for export washing is specific: 5 washes, then 2 trypsin baths, then 5 more washes. That 12-bath sequence is not interchangeable, and it matters for biosecurity certification."
-    },
-    {
-      "question": "What is the maximum total time an embryo should spend in EG cryoprotectant before loading into a straw?",
-      "choices": [
-        "3 minutes",
-        "7 minutes",
-        "15-20 minutes",
-        "30 minutes"
-      ],
-      "answer": 1,
-      "slide": 29,
-      "feedback_correct": "That's correct — total time in EG is 7 minutes, though that target adjusts slightly with temperature changes.",
-      "feedback_incorrect": "EG exposure is tightly timed at 7 minutes total, which is much shorter than glycerol exposure. Glycerol embryos require 15-20 minutes because glycerol is a larger molecule and needs more time for equilibration."
-    },
-    {
-      "question": "Which two disease organisms cannot be removed from an embryo by IETS washing and trypsin treatment?",
-      "choices": [
-        "Brucella ovis and Mycobacterium bovis",
-        "Coxiella burnetii and Campylobacter fetus",
-        "Brucella ovis and Coxiella burnetii",
-        "Toxoplasma gondii and Brucella abortus"
-      ],
-      "answer": 2,
-      "slide": 38,
-      "feedback_correct": "Correct — both Brucella ovis and Coxiella burnetii persist through washing, so control must come through donor and ram testing, not treatment.",
-      "feedback_incorrect": "Brucella ovis and Coxiella burnetii are the two organisms specifically noted as not removable by washing. The control strategy for these is testing before the flush, not washing afterward."
-    },
-    {
-      "question": "At a day 6.5 flush, what is the minimum viable stage and what is the rule about freezing embryos at this stage?",
-      "choices": [
-        "Stage 3 is minimum viable; freeze only Code 1 embryos",
-        "Stage 4 (morula) is minimum viable; do not freeze below Code 2",
-        "Stage 5 is minimum viable; must be Code 1 only",
-        "Stage 6 is minimum viable; Code 2 or better"
+        "Stage 3 (Early Morula)",
+        "Stage 4 (Morula)",
+        "Stage 5 (Early Blastocyst)",
+        "Stage 6 (Blastocyst)"
       ],
       "answer": 1,
       "slide": 18,
-      "feedback_correct": "Exactly — Stage 4 morula is the minimum at day 6.5, and the rule is clear: do not freeze below Code 2 at this stage.",
-      "feedback_incorrect": "The slide states that Stage 4 is the minimum viable stage at a day 6.5 flush, and the rule is to not freeze embryos below Code 2. Earlier stages have not developed enough to reliably survive transfer or freezing."
+      "feedback_correct": "Correct—Stage 4 is your minimum viable stage at day 6.5, and the rule is clear: do not freeze below Code 2.",
+      "feedback_incorrect": "Stage 3 embryos at day 6.5 are considered degenerates because compaction has not yet occurred, so they are not viable options. Stage 4 is where the minimum bar begins."
     },
     {
-      "question": "What must you do before moving EG embryos into the cryoprotectant, and why does it matter?",
+      "question": "What volume of hold media should be dispensed into well 4 when preparing your holding wells?",
       "choices": [
-        "Pre-warm them for 2 minutes in holding media",
-        "Confirm zona pellucida thickness under high magnification",
-        "Move them into EG with minimal hold media and start the timer immediately",
-        "Rinse them through three separate wells to remove debris"
+        "Approximately 1 mL",
+        "Approximately 2 mL",
+        "Approximately 0.5 mL",
+        "Approximately 0.2 mL"
       ],
       "answer": 2,
+      "slide": 9,
+      "feedback_correct": "That's correct—well 4 is your catheter rinse well and needs less volume, so 0.5 mL is the right amount.",
+      "feedback_incorrect": "Well 4 is used for rinsing the catheter between transfers, so it requires a smaller volume than wells 1–3. The standard is about 0.5 mL."
+    },
+    {
+      "question": "What must you do before moving on to the next donor if you encounter a heavily contaminated flush with blood clots and flocculant material?",
+      "choices": [
+        "Simply proceed with searching and note it in records",
+        "Use the IVF filter technique and tell the vet to change the catheter and IV line",
+        "Discard the entire flush and move on without reporting",
+        "Rinse the contaminated media multiple times before searching"
+      ],
+      "answer": 1,
+      "slide": 12,
+      "feedback_correct": "Exactly—you use the IVF filter technique to clean the dish for searching, and you tell the vet so they can change the catheter and IV line before the next donor.",
+      "feedback_incorrect": "Contamination does not come from nowhere—it signals a problem with the catheter or IV line that the vet needs to address. The IVF filter technique cleans the dish, but telling the vet is essential to prevent the same contamination in the next flush."
+    },
+    {
+      "question": "What is the total time an embryo should spend in EG cryoprotectant before loading into a straw?",
+      "choices": [
+        "3 to 5 minutes",
+        "7 minutes",
+        "15 to 20 minutes",
+        "10 to 12 minutes"
+      ],
+      "answer": 1,
       "slide": 29,
-      "feedback_correct": "Right — minimal hold media carry-over keeps contamination low and starting the timer immediately is critical because your total EG window is only 7 minutes.",
-      "feedback_incorrect": "When you move embryos into EG, you want to minimize the amount of hold media coming with them, and you must start timing the moment they enter the EG dish. That 7-minute window is active and controlled, so the timer starts the action."
+      "feedback_correct": "Correct—the total time in EG is 7 minutes, with timing starting when embryos enter the EG and adjusted slightly based on temperature.",
+      "feedback_incorrect": "EG exposure time is 7 minutes total. The 15–20 minute window applies to glycerol, not EG. These cryoprotectants have different exposure requirements."
     },
     {
-      "question": "An early morula is 16 to 32 cells with no tight fusion visible. How should you classify it at a day 6.5 flush and why?",
+      "question": "According to the IETS protocol for embryo export washing, what is the minimum dilution ratio required for each wash step?",
       "choices": [
-        "Stage 3 early morula; it is viable if Code 1",
-        "Stage 4 morula; acceptable for freezing if Code 2",
-        "Treat it as a degenerate unless compaction is clearly underway; lack of compaction by day 6.5 indicates it will not perform reliably",
-        "Stage 2 arrested embryo; always discard"
+        "1 microliter embryo media to 50 microliters wash media",
+        "5 microliters embryo media to at least 0.5 mL wash media",
+        "1 microliter embryo media to 100 microliters wash media",
+        "10 microliters embryo media to 1 mL wash media"
+      ],
+      "answer": 1,
+      "slide": 36,
+      "feedback_correct": "That's right—each transfer is 5 microliters of embryo-containing media into at least 0.5 mL of wash media, meeting the 1:100 minimum dilution per wash.",
+      "feedback_incorrect": "The protocol specifies 5 microliters of embryo media moved into at least 0.5 mL of wash media. This achieves the required 1:100 minimum dilution ratio for biosecurity."
+    },
+    {
+      "question": "You have just found a Stage 7 embryo graded Code 1 that is visibly pressing against a very thin zona. What should your recommendation be?",
+      "choices": [
+        "Freeze it immediately with sucrose shrinkage",
+        "Freeze it without sucrose shrinkage to preserve morphology",
+        "Transfer it fresh rather than freeze it",
+        "Discard it as not viable"
       ],
       "answer": 2,
-      "slide": 17,
-      "feedback_correct": "That's the right clinical judgment — an embryo without compaction by day 6.5 has lost its developmental window, so the default is to treat it as non-viable unless you can clearly see compaction beginning.",
-      "feedback_incorrect": "The slide notes that an early morula without clear compaction should be treated as a degenerate at day 6.5. This is not a harsh call — it reflects the biological reality that the embryo has not kept pace developmentally and is unlikely to perform in a recipient."
-    },
-    {
-      "question": "You have identified an empty zona pellucida in your flush dish. What should your next action be?",
-      "choices": [
-        "Note it and move on; the embryo has hatched and is not useful",
-        "Look carefully in the area around the empty zona for a Stage 9 ICM that may be nearby and easily overlooked",
-        "Discard it and check your search technique",
-        "Place it in well 1 for further evaluation under higher magnification"
-      ],
-      "answer": 1,
-      "slide": 23,
-      "feedback_correct": "Exactly right — an empty zona is a flag to search the surrounding area carefully, because the ICM from a Stage 9 can appear as a nondescript clump of cells that is easy to miss.",
-      "feedback_incorrect": "An empty zona is actually a useful signal in your search. The Stage 9 embryo that hatched has an ICM somewhere nearby, and it often appears as an irregular clump that blends into the background. Active searching around the empty zona can recover an embryo you might otherwise lose."
-    },
-    {
-      "question": "You are preparing to thaw a glycerol embryo and a colleague asks why you need a 4-step thaw kit instead of going straight to holding media like you would with EG. How do you explain the difference?",
-      "choices": [
-        "Glycerol embryos are more fragile and need a longer total thaw time",
-        "Glycerol is a larger molecule than EG and must be removed gradually to prevent osmotic shock to the embryo",
-        "The 4-step kit contains antibiotics that EG embryos do not need",
-        "The RSG standard requires different protocols based on the age of the embryo"
-      ],
-      "answer": 1,
-      "slide": 34,
-      "feedback_correct": "That's the right explanation — glycerol's molecular size means you must step it down gradually, not remove it all at once, to protect the embryo from osmotic damage.",
-      "feedback_incorrect": "Glycerol is a larger molecule than EG, which means it cannot be removed as quickly without causing osmotic shock to the embryo. The 4-step thaw over 20 minutes allows the glycerol to exit gradually while the embryo adjusts, protecting cell integrity."
-    },
-    {
-      "question": "You have just found 3 embryos graded 6-1, 2 embryos graded 5-1, and 1 embryo graded 7-1 on a day 6.5 flush. Which embryo requires a specific step before freezing, and what is that step?",
-      "choices": [
-        "The 6-1 embryos require sucrose shrinkage because they are already expanded",
-        "The 7-1 embryo requires sucrose shrinkage before freezing, unless it is close to hatching in which case it should be transferred fresh",
-        "The 5-1 embryos cannot be frozen and must be transferred fresh",
-        "All expanded blastocysts require pre-freezing in holding media for 5 minutes"
-      ],
-      "answer": 1,
       "slide": 21,
-      "feedback_correct": "Correct — Stage 7 expanded blastocysts need sucrose shrinkage before freezing to reduce ice crystal risk in the expanded volume, but if the embryo is already close to hatching, it should go fresh instead.",
-      "feedback_incorrect": "Stage 7 embryos are expanded, which means they carry more fluid volume and risk ice crystal formation during freezing. The sucrose shrinkage step addresses that risk, but only if the embryo has not yet begun to approach hatching — in which case fresh transfer is the right choice."
+      "feedback_correct": "Correct—Stage 7 embryos close to hatching should be transferred fresh rather than frozen because the thin, compromised zona makes freezing risky.",
+      "feedback_incorrect": "Earlier Stage 7 embryos can be frozen with sucrose shrinkage, but ones that are approaching hatching with a very thin zona are too fragile for the freeze-thaw process. Fresh transfer is the safer choice."
+    },
+    {
+      "question": "What must you do if you discover visible debris in a bottle of hold media at any point during the day?",
+      "choices": [
+        "Filter the media through Millipore and continue using it",
+        "Use it only for well 4 (rinse well) to avoid waste",
+        "Discard it immediately with no exceptions",
+        "Continue using it and document the debris in the embryo book"
+      ],
+      "answer": 2,
+      "slide": 9,
+      "feedback_correct": "That's right—any visible debris in a media bottle means immediate discard with no exceptions or workarounds.",
+      "feedback_incorrect": "Visible debris in media is a contamination risk you cannot filter away reliably. The protocol is clear: discard it immediately. There is no option to repurpose it, even for rinsing."
+    },
+    {
+      "question": "You are thawing a glycerol embryo and have completed the 5-second air thaw and 30-second water bath. What must you do next?",
+      "choices": [
+        "Place the embryo immediately into holding media on the warm stage",
+        "Expel the straw contents directly into a single recovery dish",
+        "Use the 4-step thaw kit, spending 5 minutes in each well sequentially",
+        "Rinse the straw in well 4 and repeat the water bath"
+      ],
+      "answer": 2,
+      "slide": 34,
+      "feedback_correct": "Exactly—glycerol embryos must go through the 4-step thaw kit with 5 minutes per well, one step at a time, to prevent osmotic shock.",
+      "feedback_incorrect": "Glycerol is a larger molecule than EG and must be removed gradually. Skipping the 4-step kit or combining steps will cause osmotic damage to the embryo. The stepwise removal is non-negotiable."
+    },
+    {
+      "question": "You have identified Brucella ovis in one of your donor's flushed embryos. After washing and trypsin treatment, the embryo is now zona-intact and clean. Can you certify this embryo for export?",
+      "choices": [
+        "Yes, because the IETS washing protocol removes Brucella ovis",
+        "Yes, if you use extended trypsin treatment of 120 seconds",
+        "No, because Brucella ovis is not removed by washing and cannot be certified for export",
+        "Yes, but only if the embryo is frozen with glycerol rather than EG"
+      ],
+      "answer": 2,
+      "slide": 38,
+      "feedback_correct": "Correct—Brucella ovis is not removed by the IETS washing protocol, and control is through donor and ram testing, not treatment after the fact.",
+      "feedback_incorrect": "The IETS washing protocol cannot remove Brucella ovis or Coxiella burnetii. Control happens before the flush through testing. Any embryo from a Brucella ovis-positive donor cannot be certified, no matter how much washing or treatment is applied."
     }
   ]
 }
