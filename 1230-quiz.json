@@ -1,0 +1,139 @@
+{
+  "brand": {
+    "title": "ESourceAIG (Production)",
+    "subtitle": "Knowledge Check — Introduction to Semen Analysis For RSG Team",
+    "color": "#1a73e8"
+  },
+  "questions": [
+    {
+      "question": "What is the minimum scrotal circumference for a ram that is 18 months old or older?",
+      "choices": [
+        "32 cm",
+        "33 cm",
+        "34 cm",
+        "35 cm"
+      ],
+      "answer": 2,
+      "slide": 7,
+      "feedback_correct": "Correct—18 months and older requires a minimum of 34 cm, which is the highest bracket on the scale.",
+      "feedback_incorrect": "Not quite. Remember that scrotal circumference increases by 1 cm per age bracket, reaching 34 cm at 18 months and older—the final and highest threshold."
+    },
+    {
+      "question": "How long does it take from the initiation of spermatogenesis until sperm are ready to be collected?",
+      "choices": [
+        "Approximately 4 weeks",
+        "Approximately 9 weeks",
+        "Approximately 12 weeks",
+        "Approximately 6 months"
+      ],
+      "answer": 1,
+      "slide": 8,
+      "feedback_correct": "That's right—spermatogenesis takes roughly 49 days, plus 10 to 14 days for epididymal transit, totaling approximately 9 weeks.",
+      "feedback_incorrect": "Not quite. The pipeline includes both testicular production (49 days) and epididymal transit (10–14 days), which together add up to approximately 9 weeks, not shorter or longer."
+    },
+    {
+      "question": "Which of the following is not listed as a sperm killer that must be avoided during semen collection and handling?",
+      "choices": [
+        "Direct sunlight",
+        "Contact with plastic",
+        "Water exposure",
+        "Rapid temperature change"
+      ],
+      "answer": 1,
+      "slide": 17,
+      "feedback_correct": "Correct—plastic contact is not on the sperm killer list; direct sunlight, metal contact, water, antiseptics, rapid temperature change, and prolonged air exposure are the ones to avoid.",
+      "feedback_incorrect": "Actually, that is listed as a sperm killer. The main killers are direct sunlight, metal contact, water, antiseptics, rapid temperature change, and prolonged air exposure—review the list to see which one is not included."
+    },
+    {
+      "question": "What is the correct water jacket temperature range for an artificial vagina during semen collection?",
+      "choices": [
+        "95 to 100 degrees F",
+        "105 to 110 degrees F",
+        "110 to 115 degrees F",
+        "120 to 125 degrees F"
+      ],
+      "answer": 2,
+      "slide": 15,
+      "feedback_correct": "Exactly—the water jacket must be between 110 and 115 degrees Fahrenheit to properly stimulate ejaculation.",
+      "feedback_incorrect": "Not quite. The correct range is 110 to 115 degrees Fahrenheit; temperatures outside this range will not effectively stimulate ejaculation or may harm the sample."
+    },
+    {
+      "question": "According to RSG standards, what is the minimum number of progressively motile sperm required per dose for fresh-chilled semen to pass?",
+      "choices": [
+        "10 million",
+        "20 million",
+        "30 million",
+        "50 million"
+      ],
+      "answer": 2,
+      "slide": 24,
+      "feedback_correct": "Correct—RSG fresh-chilled pass standard requires at least 30 million progressively motile sperm per dose, along with three other criteria.",
+      "feedback_incorrect": "Not quite. The RSG fresh-chilled pass standard specifies at least 30 million progressively motile sperm per dose; check the other numbers on the RSG standards slide to confirm this threshold."
+    },
+    {
+      "question": "What is the difference between a breeding soundness exam and a frozen semen quality check?",
+      "choices": [
+        "A BSE evaluates the live animal, while a frozen semen quality check evaluates the preserved sample post-thaw and reflects collection, processing, and cryopreservation success.",
+        "A frozen semen quality check is more comprehensive and always predicts the ram's breeding capability better than a BSE.",
+        "They are identical; the terms are used interchangeably in RSG protocols.",
+        "A BSE only measures scrotal circumference, while a frozen semen quality check measures all four evaluation parameters."
+      ],
+      "answer": 0,
+      "slide": 32,
+      "feedback_correct": "Exactly right—a BSE evaluates the live animal on the day of exam, while a frozen quality check evaluates the preserved sample post-thaw and reflects the entire preservation process, not just the animal's capability.",
+      "feedback_incorrect": "Not quite. A BSE evaluates the live animal—his libido, physical capacity, body condition, and semen quality at the time of exam—while a frozen quality check evaluates the preserved sample post-thaw, which reflects collection, processing, and cryopreservation success. These are distinct evaluations."
+    },
+    {
+      "question": "According to IETS protocols, which embryo stage is not suitable for conventional freezing?",
+      "choices": [
+        "Stage 5 (early blastocyst)",
+        "Stage 6 (blastocyst)",
+        "Stage 8 (hatched blastocyst)",
+        "Stage 7 (expanded blastocyst)"
+      ],
+      "answer": 2,
+      "slide": 39,
+      "feedback_correct": "Correct—stage 8 (hatched blastocyst) does not tolerate cryopreservation by standard protocols because the zona pellucida has ruptured.",
+      "feedback_incorrect": "Not quite. Stage 8, the hatched blastocyst, is unsuitable for conventional freezing because the zona pellucida has broken down. Stages 5, 6, and 7 are suitable for freezing depending on quality code."
+    },
+    {
+      "question": "You have completed the semen evaluation and found: 65% motility, 35 million live cells per straw, forward progression of 1.5 cell lengths per second, and 12% abnormal morphology. How should this frozen semen sample be categorized?",
+      "choices": [
+        "Pass",
+        "Hold",
+        "Fail",
+        "Requires veterinarian review before any categorization"
+      ],
+      "answer": 2,
+      "slide": 25,
+      "feedback_correct": "Correct—this sample fails because forward progression of 1.5 cell lengths per second does not meet the minimum of 2 cell lengths per second; a single criterion failure results in a fail category.",
+      "feedback_incorrect": "Not quite. While the sample meets some criteria (65% motility, 35 million cells, 12% abnormal morphology), the forward progression of 1.5 cell lengths per second falls short of the required minimum of 2 cell lengths per second. Any single criterion failure means the sample fails."
+    },
+    {
+      "question": "You are searching a flush dish for embryos. After using the swirl technique to concentrate embryos toward the center, what must you do next before declaring the dish clear?",
+      "choices": [
+        "Examine the center area under higher magnification and report what you find.",
+        "Perform a full systematic grid search of the entire dish to complete the mandatory two-step search process.",
+        "Drain the dish and prepare it for the next flush.",
+        "Report your findings to the veterinarian and ask if another search is needed."
+      ],
+      "answer": 1,
+      "slide": 37,
+      "feedback_correct": "That's right—the grid search is mandatory and not optional; both the swirl and the full systematic grid search must be completed before any dish is considered clear.",
+      "feedback_incorrect": "Not quite. After the swirl technique, you must perform a full systematic grid search of the entire dish. This two-step process is mandatory; skipping the grid search risks missing embryos."
+    },
+    {
+      "question": "A breeder tells you their ram just passed his breeding soundness exam but his frozen semen received a 'hold' result. How should you explain this apparent contradiction to maintain the breeder's confidence in RSG?",
+      "choices": [
+        "Tell the breeder the ram likely has a hidden fertility problem that the BSE missed and they should not use him.",
+        "Explain that a BSE evaluates the live animal on the day of exam, while a frozen quality check evaluates the preserved sample and reflects collection, processing, and cryopreservation success—these are different evaluations of different things.",
+        "Apologize for the confusing results and offer a personal opinion that the hold is probably an error.",
+        "Suggest the breeder request a second collection immediately to resolve the discrepancy."
+      ],
+      "answer": 1,
+      "slide": 32,
+      "feedback_correct": "Perfect—this response is factual, clear, and maintains confidence by explaining that the two evaluations measure different things at different times, so both results can be true simultaneously.",
+      "feedback_incorrect": "Not quite. You should explain clearly that a BSE evaluates the live animal while a frozen quality check evaluates the preserved sample—they measure different things, so both results can be valid. Avoid speculation, apologies for discrepancies, or independent opinions that contradict RSG categories."
+    }
+  ]
+}
