@@ -1,0 +1,139 @@
+{
+  "brand": {
+    "title": "ESourceAIG (Production)",
+    "subtitle": "Knowledge Check — Introduction to Fortinet IQVIA",
+    "color": "#1a73e8"
+  },
+  "questions": [
+    {
+      "question": "What is the one-sentence definition of Fortinet that you should be able to explain to any prospect?",
+      "choices": [
+        "Fortinet is a global cybersecurity company that protects organizations from digital threats.",
+        "Fortinet is a network security vendor that specializes in firewall technology.",
+        "Fortinet is a cloud-based endpoint protection platform for remote workers.",
+        "Fortinet is a compliance and audit management tool for regulated industries."
+      ],
+      "answer": 0,
+      "slide": 2,
+      "feedback_correct": "Exactly—this is the foundational message you need to deliver with confidence in every first conversation.",
+      "feedback_incorrect": "While Fortinet does offer firewalls, endpoint protection, and helps with compliance, the core definition centers on integrated cybersecurity protection across the full threat landscape. Keep the message broad and outcome-focused."
+    },
+    {
+      "question": "Which of the following best describes why integration is Fortinet's key differentiator?",
+      "choices": [
+        "Fortinet's products are cheaper than competitors' products.",
+        "Fortinet offers more products than any other cybersecurity vendor.",
+        "Fortinet's platform is built to work as one system with shared intelligence, avoiding gaps between disconnected tools.",
+        "Fortinet's platform works only on cloud infrastructure."
+      ],
+      "answer": 2,
+      "slide": 4,
+      "feedback_correct": "That's right—the integration story is about eliminating the complexity and security gaps that come from stitching together multiple point products from different vendors.",
+      "feedback_incorrect": "Integration is not about price, product quantity, or infrastructure type. It's about how the products work together as a unified system to share intelligence and eliminate the gaps where attackers operate."
+    },
+    {
+      "question": "What type of buyer cares most about risk, cost, compliance, and business continuity?",
+      "choices": [
+        "The technical buyer (CISO, IT Director, Security Architect)",
+        "The business buyer (CFO, COO, CEO, business unit leader)",
+        "The procurement buyer (Purchasing Director)",
+        "The vendor management buyer (Vendor Relationship Manager)"
+      ],
+      "answer": 1,
+      "slide": 7,
+      "feedback_correct": "Correct—business buyers focus on outcomes and impact to the organization, not how the technology works internally.",
+      "feedback_incorrect": "Technical buyers care about how solutions integrate into their environment and reduce operational overhead. Business buyers are thinking about organizational risk, cost, and continuity. Make sure you're matching your message to the buyer's priorities."
+    },
+    {
+      "question": "Which value statement is most appropriate when speaking to a technical buyer about Fortinet?",
+      "choices": [
+        "Fortinet helps your organization avoid complexity and cost by eliminating the burden of managing disconnected vendors.",
+        "Fortinet's Security Fabric lets your team manage network, cloud, and endpoint security from a unified platform—fewer gaps, less overhead.",
+        "Fortinet is the most affordable cybersecurity solution on the market.",
+        "Fortinet has been in business longer than any of its competitors."
+      ],
+      "answer": 1,
+      "slide": 8,
+      "feedback_correct": "Perfect—this value statement speaks directly to the technical buyer's concern about operational efficiency and integration.",
+      "feedback_incorrect": "The first option is better suited to a business buyer's concerns about complexity. Technical buyers care about how the platform works operationally. Lead with outcomes like unified management and reduced gaps, not marketing claims."
+    },
+    {
+      "question": "According to the course, what are the three main anchors for defending why Fortinet is different from competitors?",
+      "choices": [
+        "Price, speed of deployment, and customer support",
+        "Breadth and integration, value through lower total cost, and performance through custom-built security processors",
+        "Market share, number of employees, and years in business",
+        "Cloud compatibility, mobile support, and regulatory certifications"
+      ],
+      "answer": 1,
+      "slide": 9,
+      "feedback_correct": "Exactly—these three grounded differentiators give you something defensible to stand behind in any competitive conversation.",
+      "feedback_incorrect": "While other factors matter in a business decision, the course specifically teaches you to anchor your answer on breadth/integration (full stack, one architecture), value (lower total cost than point products), and performance (custom security processors). These are the foundations of Fortinet's competitive story."
+    },
+    {
+      "question": "A prospect says they have one security vendor, no recent incidents or audit findings, no planned cloud migration, and no contract expiration on the horizon. Based on the qualification criteria taught in this course, what should you do?",
+      "choices": [
+        "Schedule a discovery call immediately—they are a strong fit.",
+        "Consider walking away and redirecting your energy to prospects with more urgent needs, while keeping the relationship warm for future timing.",
+        "Push hard to uncover hidden problems they might not have mentioned yet.",
+        "Assume they will evaluate competitors when their contract renews in a few years."
+      ],
+      "answer": 1,
+      "slide": 14,
+      "feedback_correct": "Smart—knowing when to walk away is a skill, not a failure. Without urgency or a triggering event, the conditions for a deal are not there yet.",
+      "feedback_incorrect": "Prospects without urgency, budget pressure, or a triggering event are unlikely to move forward. Rather than waste effort, note them, keep the relationship warm, and focus on opportunities where the timing is right. That is better for both you and the prospect."
+    },
+    {
+      "question": "During a discovery conversation, a prospect mentions they are managing security across five different vendors and struggling with integration overhead. What does this signal about their fit for Fortinet?",
+      "choices": [
+        "They are probably not a good fit because they are already committed to multiple vendors.",
+        "They have a strong fit signal—they are experiencing the complexity problem Fortinet solves.",
+        "They might be a fit only if they are willing to replace all five vendors immediately.",
+        "They are a fit only if their current vendors are from a specific list of competitors."
+      ],
+      "answer": 1,
+      "slide": 12,
+      "feedback_correct": "Exactly—too many disconnected security tools is one of the key signals you are listening for that tells you a prospect is worth your time.",
+      "feedback_incorrect": "A prospect managing multiple vendors is experiencing the exact pain point Fortinet solves. This is a strong qualification signal. You do not need them to commit to replacing everyone at once; you just need to understand that complexity is a real problem for them."
+    },
+    {
+      "question": "A technical buyer in a discovery call asks you a detailed question about how Fortinet handles threat intelligence sharing between endpoint and network security modules. You are not confident in your answer. What should you do according to this course?",
+      "choices": [
+        "Admit you do not know and suggest the prospect research it on their own.",
+        "Guess at an answer to maintain credibility with the prospect.",
+        "Escalate to your solutions engineer or manager—that is not failure, that is the job.",
+        "Change the subject to something you know more about."
+      ],
+      "answer": 2,
+      "slide": 15,
+      "feedback_correct": "Correct—bringing in your solutions engineer when technical complexity is beyond your knowledge is exactly the right move and a normal part of the sales process.",
+      "feedback_incorrect": "Guessing damages credibility and can mislead the prospect. Avoiding the question or admitting defeat without escalation misses an opportunity to get the right answer into the conversation. Escalation is a strength, not a weakness—it shows you know your limits and have resources to back you up."
+    },
+    {
+      "question": "You are qualifying a prospect and they tell you they have authority to make a security decision, a recent breach they want to prevent from happening again, and a budget already approved. However, they are locked into a three-year contract with their current security vendor with no early exit option. How should you assess this opportunity?",
+      "choices": [
+        "This is a strong fit opportunity—schedule a demo immediately.",
+        "This is an early-stage prospect—provide resources and schedule a follow-up.",
+        "The timing is wrong—note them, keep the relationship warm, and redirect your effort to opportunities where you can win now.",
+        "This is a lost opportunity and should be removed from your pipeline entirely."
+      ],
+      "answer": 2,
+      "slide": 14,
+      "feedback_correct": "That's right—even with authority, urgency, and budget, being locked into a competitor's contract eliminates the conditions for a near-term deal. Keep the relationship alive but focus on prospects you can actually close.",
+      "feedback_incorrect": "While this prospect has three important qualifying factors, the locked-in contract with no exit creates a timing barrier that is hard to overcome. This is a signal to pause your active pursuit and maintain the relationship for future conversations when their contract situation changes."
+    },
+    {
+      "question": "What should you do immediately after the course ends and before your first prospect conversation?",
+      "choices": [
+        "Memorize all of Fortinet's product names and technical specifications.",
+        "Contact your manager to request a list of all past Fortinet deals and their contract values.",
+        "Go to fortinet.com, bookmark it, and spend time exploring how Fortinet describes its solutions, the industries it highlights, and the problems it solves.",
+        "Schedule calls with five prospects to practice your pitch."
+      ],
+      "answer": 2,
+      "slide": 18,
+      "feedback_correct": "Perfect—this is the one foundational action the course recommends to ground yourself before real customer conversations.",
+      "feedback_incorrect": "While memorizing specs and historical deals can be useful, the course emphasizes that fortinet.com is a living resource you should visit before each customer conversation. It reflects current products, messaging, and solutions. That is your most practical next step."
+    }
+  ]
+}
