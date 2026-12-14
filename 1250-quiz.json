@@ -1,0 +1,139 @@
+{
+  "brand": {
+    "title": "ESourceAIG (Production)",
+    "subtitle": "Knowledge Check — Introduction to Fortinet",
+    "color": "#1a73e8"
+  },
+  "questions": [
+    {
+      "question": "According to the course, what is the single integrated platform that Fortinet is built on?",
+      "choices": [
+        "FortiOS",
+        "The Security Fabric",
+        "FortiGate NGFW",
+        "FortiAnalyzer"
+      ],
+      "answer": 1,
+      "slide": 4,
+      "feedback_correct": "Exactly—the Security Fabric is Fortinet's core platform concept that ties the entire portfolio together.",
+      "feedback_incorrect": "While FortiOS, FortiGate, and FortiAnalyzer are all important Fortinet products, the Security Fabric is the single integrated platform that the course emphasizes as foundational to understanding Fortinet."
+    },
+    {
+      "question": "Which of the following is NOT one of the three outcomes that customers actually care about?",
+      "choices": [
+        "Stronger security posture",
+        "Simplified operations",
+        "Lower total cost of ownership",
+        "Increased product feature count"
+      ],
+      "answer": 3,
+      "slide": 5,
+      "feedback_correct": "Right—the course identifies three customer outcomes: stronger security posture, simplified operations, and lower total cost of ownership. Feature count is not among them.",
+      "feedback_incorrect": "The course teaches that customers care about three specific outcomes: stronger security posture, simplified operations, and lower total cost of ownership. These are the results that actually matter to buyers, not the number of features a product has."
+    },
+    {
+      "question": "Which Fortinet solution category should you lead with when a customer is modernizing branches or moving to hybrid work?",
+      "choices": [
+        "FortiAnalyzer and FortiSOAR",
+        "FortiGate with integrated SD-WAN",
+        "FortiClient and FortiEDR",
+        "FortiSIEM and threat intelligence"
+      ],
+      "answer": 1,
+      "slide": 12,
+      "feedback_correct": "Correct—when customers are modernizing branches or shifting to hybrid work, FortiGate with integrated SD-WAN is the right entry point.",
+      "feedback_incorrect": "The course maps specific solutions to specific problems. For branch modernization and hybrid work, FortiGate with integrated SD-WAN is the solution to lead with, because that's where business agility and cost savings are delivered."
+    },
+    {
+      "question": "What does the course identify as the key difference in how you should adapt your message for a business or operations leader versus a technical audience?",
+      "choices": [
+        "Lead technical audiences with ROI and cost savings, and technical audiences with integration details",
+        "Lead business audiences with consolidated vendor management and simplified operations, not protocol or telemetry details",
+        "Lead business audiences with technical depth and integration proof",
+        "Lead technical audiences with executive risk and regulatory posture"
+      ],
+      "answer": 1,
+      "slide": 14,
+      "feedback_correct": "Exactly—the course emphasizes leading business audiences with vendor consolidation and simplified management, while technical audiences want to hear about how the Security Fabric shares telemetry and reduces manual work.",
+      "feedback_incorrect": "The course teaches that business audiences care about consolidated vendor management and simpler operations, not technical protocols. Technical audiences, by contrast, want to understand how the platform works and reduces their manual workload."
+    },
+    {
+      "question": "According to the course, what should you do immediately when a competitor is named in a sales conversation?",
+      "choices": [
+        "Immediately counter with Fortinet's advantages to regain control of the conversation",
+        "Dismiss the competitor's value and pivot to Fortinet's strengths",
+        "Listen fully, acknowledge the competitor's strength honestly, and then pivot to what Fortinet does that they don't",
+        "Change the subject to a different topic to avoid the competitive discussion"
+      ],
+      "answer": 2,
+      "slide": 21,
+      "feedback_correct": "Perfect—the course teaches that listening fully and acknowledging the competitor honestly builds credibility before you pivot to Fortinet's differentiators.",
+      "feedback_incorrect": "The course emphasizes that credibility is currency in a sales conversation. Dismissing or immediately countering a competitor damages that credibility. Instead, listen, acknowledge what they do well, and then pivot clearly to what Fortinet does that they don't."
+    },
+    {
+      "question": "What is the recommended time allocation in a first customer meeting according to the course's conversation framework?",
+      "choices": [
+        "60% discovery, 30% next steps, 10% solution alignment",
+        "10% discovery, 60% solution alignment, 30% next steps",
+        "60% discovery, 30% solution alignment, 10% next steps",
+        "30% discovery, 60% solution alignment, 10% next steps"
+      ],
+      "answer": 2,
+      "slide": 25,
+      "feedback_correct": "Correct—the course teaches that most reps invert this ratio, but the right balance is 60% discovery, 30% solution alignment, and 10% next steps.",
+      "feedback_incorrect": "The course emphasizes that discovery should dominate a first meeting. Most reps spend too much time pitching solutions, but the optimal ratio is 60% listening and asking discovery questions, 30% connecting to solutions, and only 10% closing on next steps."
+    },
+    {
+      "question": "Which two of Fortinet's four genuine differentiators relate directly to custom technology Fortinet builds itself?",
+      "choices": [
+        "Purpose-built ASICs and FortiOS",
+        "Single-vendor platform and analyst recognition",
+        "FortiOS and analyst recognition",
+        "Purpose-built ASICs and analyst recognition"
+      ],
+      "answer": 0,
+      "slide": 18,
+      "feedback_correct": "Exactly—purpose-built ASICs are custom silicon Fortinet designs itself, and FortiOS is Fortinet's own operating system across the product family.",
+      "feedback_incorrect": "The course identifies four differentiators: purpose-built ASICs, single-vendor platform, FortiOS, and ecosystem partnerships. Of these, the ones Fortinet builds itself are the custom silicon (ASICs) and the unified operating system (FortiOS)."
+    },
+    {
+      "question": "When handling the objection 'Fortinet is just a firewall company,' what should you do according to the course?",
+      "choices": [
+        "Get defensive and explain why the statement is completely false",
+        "Reframe with the breadth of the Security Fabric and customer examples across SD-WAN, cloud, and SecOps",
+        "Acknowledge that Fortinet started as a firewall company but is now diversifying",
+        "Ask the prospect which firewall they currently use to understand their frame of reference"
+      ],
+      "answer": 1,
+      "slide": 20,
+      "feedback_correct": "Perfect—the course teaches that you should reframe with concrete evidence of breadth across multiple solution categories, not get defensive.",
+      "feedback_incorrect": "The course teaches that when objections arise, the right move is to reframe the conversation with evidence of breadth. In this case, pointing to SD-WAN, cloud security, and SecOps solutions proves Fortinet is far more than a firewall company."
+    },
+    {
+      "question": "According to the course's discovery framework, what is the primary purpose of asking 'If you could change one thing about your current security setup, what would it be?'",
+      "choices": [
+        "To identify which Fortinet product they should purchase",
+        "To give the customer a chance to tell you exactly what they want without leading them",
+        "To understand their budget constraints for the coming year",
+        "To assess whether they are ready to move forward with a sales conversation"
+      ],
+      "answer": 1,
+      "slide": 26,
+      "feedback_correct": "Right—the course identifies this as one of four discovery questions that lets the customer articulate their own priorities rather than you directing the conversation.",
+      "feedback_incorrect": "Discovery questions are designed to surface the prospect's actual pain and priorities. This particular question is powerful because it lets them tell you what matters most without you steering the answer, which helps you uncover their real needs."
+    },
+    {
+      "question": "In the context of this course, why does the instructor emphasize that reps should memorize the shape of the Fortinet one-sentence definition rather than recite it word-for-word?",
+      "choices": [
+        "Because the sentence is too long to remember accurately",
+        "Because saying it in your own voice makes it authentic to your prospect rather than sounding rehearsed",
+        "Because Fortinet changes the official sentence every quarter",
+        "Because different personas require completely different definitions"
+      ],
+      "answer": 1,
+      "slide": 4,
+      "feedback_correct": "Exactly—the course teaches that memorizing the structure and internalizing the message is more valuable than delivering a scripted line. Your own voice builds credibility.",
+      "feedback_incorrect": "The course emphasizes authenticity in customer conversations. While the words of the Fortinet definition are important, delivering them in your own natural voice—rather than reciting them like a script—is what actually lands with a prospect and builds trust."
+    }
+  ]
+}
